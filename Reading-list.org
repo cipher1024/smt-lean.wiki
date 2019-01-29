@@ -13,4 +13,4 @@
 
  - [[http://www21.in.tum.de/~boehmes/sledgehammer_smt.pdf][Extending Sledgehammer with SMT solvers]]
 
-This has a nice summary of how sledgehammer works.
+   This has a nice summary of how sledgehammer works.
