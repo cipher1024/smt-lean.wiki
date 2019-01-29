@@ -15,7 +15,7 @@
 
    This has a nice summary of how sledgehammer works.
 
- - [[leodemoura.github.io/files/SMTProofs.pdf][Proofs in Satisfiability Modulo Theories]]
+ - [[https://leodemoura.github.io/files/SMTProofs.pdf][Proofs in Satisfiability Modulo Theories]]
 
  - [[https://members.loria.fr/PFontaine/Besson1.pdf][A Flexible Proof Format for SMT: a Proposal]]
 
