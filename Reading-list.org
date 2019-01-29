@@ -1,10 +1,16 @@
- - [[https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/nbjorner-iwil08.pdf][This paper (especially section 3 describing the proof language) by Leo and Nikolaj]]
+* Reading list
+
+ - [[https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/nbjorner-iwil08.pdf][Proofs and refutations, and Z3]]
+   In particular, we should look at section 3, which is about Z3's proof language.
+
    There is also a brief description of how models are produced. The links in that section to ~research.microsoft.com~ appear to be broken.
 
- - [[https://rise4fun.com/Z3/tutorial/guide][Z3 tutorial at rise4fun]]
+ - [[https://rise4fun.com/Z3/tutorial/guide][Z3 - Guide (tutorial at rise3fun)]]
 
  - [[http://www21.in.tum.de/~boehmes/proofrec.pdf][Reconstructing Z3 proofs in Isabelle]]
 
- - What seems to be a later draft of the [[http://www21.in.tum.de/~boehmes/fast_proof_rec/fast_proof_rec.pdf][same paper, published in ITP 2014]]
+ - [[http://www21.in.tum.de/~boehmes/fast_proof_rec/fast_proof_rec.pdf][Fast LCF-style proof reconstruction for Z3]]
 
- - Unrelatedly, [[http://www21.in.tum.de/~boehmes/sledgehammer_smt.pdf][this paper]] has a nice summary of how Isabelle's sledgehammer works
+ - [[http://www21.in.tum.de/~boehmes/sledgehammer_smt.pdf][Extending Sledgehammer with SMT solvers]]
+
+This has a nice summary of how sledgehammer works.
