@@ -15,10 +15,10 @@
 
    This has a nice summary of how sledgehammer works.
 
- - Proofs in Satisfiability Modulo Theories, [[leodemoura.github.io/files/SMTProofs.pdf][here]]
+ - [[leodemoura.github.io/files/SMTProofs.pdf][Proofs in Satisfiability Modulo Theories]]
 
- - A Flexible Proof Format for SMT: a Proposal, [[https://members.loria.fr/PFontaine/Besson1.pdf][here]]
+ - [[https://members.loria.fr/PFontaine/Besson1.pdf][A Flexible Proof Format for SMT: a Proposal]]
 
- - SMT proof checking using a logical framework, [[http://lara.epfl.ch/~reynolds/fmsd12.pdf][here]]
+ - [[http://lara.epfl.ch/~reynolds/fmsd12.pdf][SMT proof checking using a logical framework]]
 
- - Better SMT Proofs for Easier Reconstruction, [[http://matryoshka.gforge.inria.fr/pubs/better_smt_proofs_abstract.pdf][here]]
+ - [[http://matryoshka.gforge.inria.fr/pubs/better_smt_proofs_abstract.pdf][Better SMT Proofs for Easier Reconstruction]]
